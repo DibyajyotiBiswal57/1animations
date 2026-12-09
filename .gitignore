@@ -1,0 +1,28 @@
+
+# Manim render outputs & partial movie cache
+media/
+videos/
+images/
+texts/
+Tex/
+partial_movie_files/
+*.mp4
+*.mov
+*.mkv
+*.png
+*.wav
+*.mp3
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# OS & editor files
+.DS_Store
+.vscode/
+.idea/
+
