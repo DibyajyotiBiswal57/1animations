@@ -1,4 +1,4 @@
-#https://www.instagram.com/p/DgMcGXHP9Mo/
+#Instagram post - https://www.instagram.com/p/DgMcGXHP9Mo/
 
 from manim import *
 import numpy as np
